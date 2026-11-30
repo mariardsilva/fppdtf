@@ -4,6 +4,8 @@ import statistics
 from collections import defaultdict
 from pathlib import Path
 
+from relatorio_detalhado import create_detailed_report
+
 ROOT = Path(__file__).resolve().parent
 RAW_CSV = ROOT / "medicoes.csv"
 SUMMARY_CSV = ROOT / "resumo_configuracoes.csv"
@@ -539,6 +541,9 @@ def main():
     summary, sequential, reference, generation, fraction = build_summary(rows)
     write_summary_csv(summary, sequential)
     create_report(rows, summary, sequential, reference, generation, fraction)
+    create_detailed_report(
+        rows, summary, sequential, reference, generation, fraction,
+        CHART_DIR, REPORT)
     valid_counts = defaultdict(int)
     for row in rows:
         if row["validacao"] == "ok":

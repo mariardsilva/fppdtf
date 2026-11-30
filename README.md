@@ -47,8 +47,11 @@ Depois de copiar os `.out` para as pastas `sequencial/` e `paralelo/` no
 computador local, com Python, NumPy e Matplotlib disponíveis, execute `python analisar.py`
 na raiz para validar as repetições, preencher
 `medicoes.csv`, gerar `resumo_configuracoes.csv`, os gráficos e o relatório
-`relatorio.pdf`. A análise marca explicitamente execuções sem tempos de cálculo
-de todos os ranks e não as inclui nos resumos.
+detalhado `relatorio.pdf` (seis páginas). A análise marca explicitamente
+execuções sem tempos de cálculo de todos os ranks e não as inclui nos resumos.
+O PDF responde individualmente às seis perguntas de análise do enunciado;
+Python é utilizado somente nesse pós-processamento, não na aplicação nem nas
+medições em MPI.
 
 ## Divisão do trabalho
 
@@ -70,6 +73,7 @@ excluído dos resumos. Há dez execuções válidas para a referência sequencia
 para cada configuração paralela.
 
 `resumo_configuracoes.csv`, os gráficos em `graficos/` e `relatorio.pdf` foram
-gerados a partir desses arquivos reais por `python analisar.py`. Para repetir a
-análise depois de coletar novos `.out`, execute o comando na raiz do projeto;
-os arquivos CSV e o relatório serão atualizados.
+gerados a partir desses arquivos reais por `python analisar.py`; a composição
+do relatório está em `relatorio_detalhado.py`. Para repetir a análise depois
+de coletar novos `.out`, execute o comando na raiz do projeto; os arquivos CSV,
+os gráficos e o relatório serão atualizados.
