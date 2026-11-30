@@ -1,0 +1,31 @@
+Sequencial: N=17, host=atlantica03
+Tempo de geração:       0.000 s
+Tempo de multiplicação: 0.000 s
+Tempo total:            0.000 s
+Verificação:
+  C[0][0]     = 3.295241201040007
+  C[0][N-1]   = 4.643221460339463
+  C[N-1][0]   = 4.231097400923948
+  C[N-1][N-1] = 5.332706628181398
+  Checksum    = 1235.248623942403128
+Paralelo: N=17, host=atlantica03, processos=4, rank0=0
+Tempo de distribuição rank 1: 0.000 s
+Tempo de cálculo rank 1: 0.000 s
+Tempo de distribuição rank 2: 0.000 s
+Tempo de cálculo rank 2: 0.000 s
+Tempo de distribuição rank 3: 0.000 s
+Tempo de cálculo rank 3: 0.000 s
+Tempo de cálculo rank 1: 0.000 s
+Tempo de cálculo rank 2: 0.000 s
+Tempo de cálculo rank 3: 0.000 s
+Tempo de geração:       0.000 s
+Tempo de distribuição (máximo): 0.000 s
+Tempo de cálculo (máximo):      0.000 s
+Tempo de coleta:        0.000 s
+Tempo total:            0.001 s
+Verificação:
+  C[0][0]     = 3.295241201040007
+  C[0][N-1]   = 4.643221460339463
+  C[N-1][0]   = 4.231097400923948
+  C[N-1][N-1] = 5.332706628181398
+  Checksum    = 1235.248623942403128

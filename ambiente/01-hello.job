@@ -1,0 +1,17 @@
+#!/bin/bash
+#SBATCH -J mpi-hello
+#SBATCH -N 2
+#SBATCH -n 2
+#SBATCH --ntasks-per-node=1
+#SBATCH --exclusive
+#SBATCH -t 00:10:00
+#SBATCH -o 01-hello.%j.out
+
+set -euo pipefail
+
+echo "Início: $(date)"
+echo "Job:    $SLURM_JOB_ID"
+echo "Nós:    $SLURM_JOB_NODELIST"
+mpirun -np 2 ./hello
+lscpu
+echo "Fim:    $(date)"

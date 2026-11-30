@@ -1,0 +1,15 @@
+#!/bin/bash
+#SBATCH -J lscpu
+#SBATCH -N 1
+#SBATCH -n 1
+#SBATCH --exclusive
+#SBATCH -t 00:10:00
+#SBATCH -o lscpu.%j.out
+
+set -euo pipefail
+
+echo "Início: $(date)"
+echo "Job:    $SLURM_JOB_ID"
+echo "Nós:    $SLURM_JOB_NODELIST"
+lscpu
+echo "Fim:    $(date)"

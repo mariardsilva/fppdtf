@@ -1,0 +1,584 @@
+Início: Mon Nov 30 09:08:48 -03 2026
+Job:    48716
+Nós:    atlantica04
+== Repetição 1
+Paralelo: N=5000, host=atlantica04, processos=16, rank0=0
+Tempo de distribuição rank 1: 0.240 s
+Tempo de cálculo rank 1: 66.805 s
+Tempo de cálculo rank 1: 66.805 s
+Tempo de distribuição rank 2: 0.580 s
+Tempo de cálculo rank 2: 66.806 s
+Tempo de cálculo rank 2: 66.806 s
+Tempo de distribuição rank 3: 0.884 s
+Tempo de cálculo rank 3: 66.400 s
+Tempo de cálculo rank 3: 66.400 s
+Tempo de distribuição rank 4: 1.170 s
+Tempo de cálculo rank 4: 66.718 s
+Tempo de cálculo rank 4: 66.718 s
+Tempo de distribuição rank 5: 1.419 s
+Tempo de cálculo rank 5: 66.143 s
+Tempo de cálculo rank 5: 66.143 s
+Tempo de distribuição rank 6: 1.688 s
+Tempo de cálculo rank 6: 65.821 s
+Tempo de cálculo rank 6: 65.821 s
+Tempo de distribuição rank 7: 1.974 s
+Tempo de cálculo rank 7: 66.753 s
+Tempo de cálculo rank 7: 66.753 s
+Tempo de distribuição rank 8: 2.307 s
+Tempo de cálculo rank 8: 65.711 s
+Tempo de cálculo rank 8: 65.711 s
+Tempo de distribuição rank 9: 2.569 s
+Tempo de cálculo rank 9: 66.330 s
+Tempo de cálculo rank 9: 66.330 s
+Tempo de distribuição rank 10: 2.798 s
+Tempo de cálculo rank 10: 64.475 s
+Tempo de cálculo rank 10: 64.475 s
+Tempo de distribuição rank 11: 3.028 s
+Tempo de cálculo rank 11: 65.104 s
+Tempo de cálculo rank 11: 65.104 s
+Tempo de distribuição rank 12: 3.300 s
+Tempo de cálculo rank 12: 66.366 s
+Tempo de cálculo rank 12: 66.366 s
+Tempo de distribuição rank 13: 3.657 s
+Tempo de cálculo rank 13: 65.976 s
+Tempo de cálculo rank 13: 65.976 s
+Tempo de distribuição rank 14: 3.958 s
+Tempo de cálculo rank 14: 65.749 s
+Tempo de cálculo rank 14: 65.749 s
+Tempo de distribuição rank 15: 4.208 s
+Tempo de cálculo rank 15: 65.612 s
+Tempo de cálculo rank 15: 65.612 s
+Tempo de geração:       1.090 s
+Tempo de distribuição (máximo): 4.209 s
+Tempo de cálculo (máximo):      66.806 s
+Tempo de coleta:        1.531 s
+Tempo total:            72.616 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 2
+Paralelo: N=5000, host=atlantica04, processos=16, rank0=0
+Tempo de distribuição rank 1: 0.301 s
+Tempo de cálculo rank 1: 68.967 s
+Tempo de cálculo rank 1: 68.967 s
+Tempo de distribuição rank 2: 0.671 s
+Tempo de cálculo rank 2: 62.212 s
+Tempo de cálculo rank 2: 62.212 s
+Tempo de distribuição rank 3: 0.927 s
+Tempo de cálculo rank 3: 61.531 s
+Tempo de cálculo rank 3: 61.531 s
+Tempo de distribuição rank 4: 1.411 s
+Tempo de cálculo rank 4: 61.221 s
+Tempo de cálculo rank 4: 61.221 s
+Tempo de distribuição rank 5: 1.738 s
+Tempo de cálculo rank 5: 68.977 s
+Tempo de cálculo rank 5: 68.977 s
+Tempo de distribuição rank 6: 2.012 s
+Tempo de cálculo rank 6: 68.742 s
+Tempo de cálculo rank 6: 68.742 s
+Tempo de distribuição rank 7: 2.298 s
+Tempo de cálculo rank 7: 61.852 s
+Tempo de cálculo rank 7: 61.852 s
+Tempo de distribuição rank 8: 2.561 s
+Tempo de cálculo rank 8: 68.477 s
+Tempo de cálculo rank 8: 68.477 s
+Tempo de distribuição rank 9: 2.829 s
+Tempo de cálculo rank 9: 69.191 s
+Tempo de cálculo rank 9: 69.191 s
+Tempo de distribuição rank 10: 3.074 s
+Tempo de cálculo rank 10: 61.732 s
+Tempo de cálculo rank 10: 61.732 s
+Tempo de distribuição rank 11: 3.331 s
+Tempo de cálculo rank 11: 62.331 s
+Tempo de cálculo rank 11: 62.331 s
+Tempo de distribuição rank 12: 3.604 s
+Tempo de cálculo rank 12: 62.154 s
+Tempo de cálculo rank 12: 62.154 s
+Tempo de distribuição rank 13: 3.840 s
+Tempo de cálculo rank 13: 68.902 s
+Tempo de cálculo rank 13: 68.902 s
+Tempo de distribuição rank 14: 4.110 s
+Tempo de cálculo rank 14: 68.715 s
+Tempo de cálculo rank 14: 68.715 s
+Tempo de distribuição rank 15: 4.584 s
+Tempo de cálculo rank 15: 68.829 s
+Tempo de cálculo rank 15: 68.829 s
+Tempo de geração:       1.086 s
+Tempo de distribuição (máximo): 4.585 s
+Tempo de cálculo (máximo):      69.191 s
+Tempo de coleta:        4.943 s
+Tempo total:            75.168 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 3
+Paralelo: N=5000, host=atlantica04, processos=16, rank0=0
+Tempo de distribuição rank 1: 0.263 s
+Tempo de cálculo rank 1: 68.463 s
+Tempo de cálculo rank 1: 68.463 s
+Tempo de distribuição rank 2: 0.547 s
+Tempo de cálculo rank 2: 67.853 s
+Tempo de cálculo rank 2: 67.853 s
+Tempo de distribuição rank 3: 0.949 s
+Tempo de cálculo rank 3: 67.693 s
+Tempo de cálculo rank 3: 67.693 s
+Tempo de distribuição rank 4: 1.286 s
+Tempo de cálculo rank 4: 64.746 s
+Tempo de cálculo rank 4: 64.746 s
+Tempo de distribuição rank 5: 1.556 s
+Tempo de cálculo rank 5: 63.786 s
+Tempo de cálculo rank 5: 63.786 s
+Tempo de distribuição rank 6: 1.887 s
+Tempo de cálculo rank 6: 62.973 s
+Tempo de cálculo rank 6: 62.973 s
+Tempo de distribuição rank 7: 2.139 s
+Tempo de cálculo rank 7: 62.628 s
+Tempo de cálculo rank 7: 62.628 s
+Tempo de distribuição rank 8: 2.493 s
+Tempo de cálculo rank 8: 62.535 s
+Tempo de cálculo rank 8: 62.535 s
+Tempo de distribuição rank 9: 2.832 s
+Tempo de cálculo rank 9: 68.084 s
+Tempo de cálculo rank 9: 68.084 s
+Tempo de distribuição rank 10: 3.148 s
+Tempo de cálculo rank 10: 64.903 s
+Tempo de cálculo rank 10: 64.903 s
+Tempo de distribuição rank 11: 3.493 s
+Tempo de cálculo rank 11: 68.031 s
+Tempo de cálculo rank 11: 68.031 s
+Tempo de distribuição rank 12: 3.750 s
+Tempo de cálculo rank 12: 66.370 s
+Tempo de cálculo rank 12: 66.370 s
+Tempo de distribuição rank 13: 3.980 s
+Tempo de cálculo rank 13: 68.225 s
+Tempo de cálculo rank 13: 68.225 s
+Tempo de distribuição rank 14: 4.264 s
+Tempo de cálculo rank 14: 65.243 s
+Tempo de cálculo rank 14: 65.243 s
+Tempo de distribuição rank 15: 4.538 s
+Tempo de cálculo rank 15: 67.184 s
+Tempo de cálculo rank 15: 67.184 s
+Tempo de geração:       1.086 s
+Tempo de distribuição (máximo): 4.539 s
+Tempo de cálculo (máximo):      68.463 s
+Tempo de coleta:        5.178 s
+Tempo total:            74.584 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 4
+Paralelo: N=5000, host=atlantica04, processos=16, rank0=0
+Tempo de distribuição rank 1: 0.257 s
+Tempo de cálculo rank 1: 65.888 s
+Tempo de cálculo rank 1: 65.888 s
+Tempo de distribuição rank 2: 0.627 s
+Tempo de cálculo rank 2: 66.538 s
+Tempo de cálculo rank 2: 66.538 s
+Tempo de distribuição rank 3: 0.863 s
+Tempo de cálculo rank 3: 64.412 s
+Tempo de cálculo rank 3: 64.412 s
+Tempo de distribuição rank 4: 1.119 s
+Tempo de cálculo rank 4: 66.909 s
+Tempo de cálculo rank 4: 66.909 s
+Tempo de distribuição rank 5: 1.424 s
+Tempo de cálculo rank 5: 65.132 s
+Tempo de cálculo rank 5: 65.132 s
+Tempo de distribuição rank 6: 1.735 s
+Tempo de cálculo rank 6: 66.231 s
+Tempo de cálculo rank 6: 66.231 s
+Tempo de distribuição rank 7: 2.062 s
+Tempo de cálculo rank 7: 66.692 s
+Tempo de cálculo rank 7: 66.692 s
+Tempo de distribuição rank 8: 2.319 s
+Tempo de cálculo rank 8: 66.307 s
+Tempo de cálculo rank 8: 66.307 s
+Tempo de distribuição rank 9: 2.623 s
+Tempo de cálculo rank 9: 66.748 s
+Tempo de cálculo rank 9: 66.748 s
+Tempo de distribuição rank 10: 2.970 s
+Tempo de cálculo rank 10: 65.050 s
+Tempo de cálculo rank 10: 65.050 s
+Tempo de distribuição rank 11: 3.219 s
+Tempo de cálculo rank 11: 66.135 s
+Tempo de cálculo rank 11: 66.135 s
+Tempo de distribuição rank 12: 3.555 s
+Tempo de cálculo rank 12: 66.609 s
+Tempo de cálculo rank 12: 66.609 s
+Tempo de distribuição rank 13: 3.807 s
+Tempo de cálculo rank 13: 64.866 s
+Tempo de cálculo rank 13: 64.866 s
+Tempo de distribuição rank 14: 4.042 s
+Tempo de cálculo rank 14: 65.864 s
+Tempo de cálculo rank 14: 65.864 s
+Tempo de distribuição rank 15: 4.278 s
+Tempo de cálculo rank 15: 65.064 s
+Tempo de cálculo rank 15: 65.064 s
+Tempo de geração:       1.090 s
+Tempo de distribuição (máximo): 4.278 s
+Tempo de cálculo (máximo):      66.909 s
+Tempo de coleta:        2.041 s
+Tempo total:            72.686 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 5
+Paralelo: N=5000, host=atlantica04, processos=16, rank0=0
+Tempo de distribuição rank 1: 0.283 s
+Tempo de cálculo rank 1: 64.455 s
+Tempo de cálculo rank 1: 64.455 s
+Tempo de distribuição rank 2: 0.538 s
+Tempo de cálculo rank 2: 63.713 s
+Tempo de cálculo rank 2: 63.713 s
+Tempo de distribuição rank 3: 0.860 s
+Tempo de cálculo rank 3: 65.296 s
+Tempo de cálculo rank 3: 65.296 s
+Tempo de distribuição rank 4: 1.089 s
+Tempo de cálculo rank 4: 67.246 s
+Tempo de cálculo rank 4: 67.246 s
+Tempo de distribuição rank 5: 1.329 s
+Tempo de cálculo rank 5: 63.251 s
+Tempo de cálculo rank 5: 63.251 s
+Tempo de distribuição rank 6: 1.579 s
+Tempo de cálculo rank 6: 66.500 s
+Tempo de cálculo rank 6: 66.500 s
+Tempo de distribuição rank 7: 2.091 s
+Tempo de cálculo rank 7: 66.372 s
+Tempo de cálculo rank 7: 66.372 s
+Tempo de distribuição rank 8: 2.373 s
+Tempo de cálculo rank 8: 66.429 s
+Tempo de cálculo rank 8: 66.429 s
+Tempo de distribuição rank 9: 2.647 s
+Tempo de cálculo rank 9: 67.151 s
+Tempo de cálculo rank 9: 67.151 s
+Tempo de distribuição rank 10: 3.044 s
+Tempo de cálculo rank 10: 66.501 s
+Tempo de cálculo rank 10: 66.501 s
+Tempo de distribuição rank 11: 3.427 s
+Tempo de cálculo rank 11: 67.509 s
+Tempo de cálculo rank 11: 67.509 s
+Tempo de distribuição rank 12: 3.665 s
+Tempo de cálculo rank 12: 64.075 s
+Tempo de cálculo rank 12: 64.075 s
+Tempo de distribuição rank 13: 3.925 s
+Tempo de cálculo rank 13: 67.367 s
+Tempo de cálculo rank 13: 67.367 s
+Tempo de distribuição rank 14: 4.236 s
+Tempo de cálculo rank 14: 63.559 s
+Tempo de cálculo rank 14: 63.559 s
+Tempo de distribuição rank 15: 4.658 s
+Tempo de cálculo rank 15: 64.665 s
+Tempo de cálculo rank 15: 64.665 s
+Tempo de geração:       1.100 s
+Tempo de distribuição (máximo): 4.659 s
+Tempo de cálculo (máximo):      67.509 s
+Tempo de coleta:        1.748 s
+Tempo total:            73.396 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 6
+Paralelo: N=5000, host=atlantica04, processos=16, rank0=0
+Tempo de distribuição rank 1: 0.234 s
+Tempo de cálculo rank 1: 64.114 s
+Tempo de cálculo rank 1: 64.114 s
+Tempo de distribuição rank 2: 0.467 s
+Tempo de cálculo rank 2: 67.725 s
+Tempo de cálculo rank 2: 67.725 s
+Tempo de distribuição rank 3: 0.747 s
+Tempo de cálculo rank 3: 67.775 s
+Tempo de cálculo rank 3: 67.775 s
+Tempo de distribuição rank 4: 0.998 s
+Tempo de cálculo rank 4: 67.424 s
+Tempo de cálculo rank 4: 67.424 s
+Tempo de distribuição rank 5: 1.360 s
+Tempo de cálculo rank 5: 67.927 s
+Tempo de cálculo rank 5: 67.927 s
+Tempo de distribuição rank 6: 1.704 s
+Tempo de cálculo rank 6: 67.955 s
+Tempo de cálculo rank 6: 67.955 s
+Tempo de distribuição rank 7: 1.994 s
+Tempo de cálculo rank 7: 67.440 s
+Tempo de cálculo rank 7: 67.440 s
+Tempo de distribuição rank 8: 2.241 s
+Tempo de cálculo rank 8: 67.659 s
+Tempo de cálculo rank 8: 67.659 s
+Tempo de distribuição rank 9: 2.611 s
+Tempo de cálculo rank 9: 64.614 s
+Tempo de cálculo rank 9: 64.614 s
+Tempo de distribuição rank 10: 2.873 s
+Tempo de cálculo rank 10: 67.564 s
+Tempo de cálculo rank 10: 67.564 s
+Tempo de distribuição rank 11: 3.109 s
+Tempo de cálculo rank 11: 63.543 s
+Tempo de cálculo rank 11: 63.543 s
+Tempo de distribuição rank 12: 3.399 s
+Tempo de cálculo rank 12: 64.945 s
+Tempo de cálculo rank 12: 64.945 s
+Tempo de distribuição rank 13: 3.734 s
+Tempo de cálculo rank 13: 63.607 s
+Tempo de cálculo rank 13: 63.607 s
+Tempo de distribuição rank 14: 3.995 s
+Tempo de cálculo rank 14: 64.467 s
+Tempo de cálculo rank 14: 64.467 s
+Tempo de distribuição rank 15: 4.223 s
+Tempo de cálculo rank 15: 63.081 s
+Tempo de cálculo rank 15: 63.081 s
+Tempo de geração:       1.099 s
+Tempo de distribuição (máximo): 4.223 s
+Tempo de cálculo (máximo):      67.955 s
+Tempo de coleta:        3.848 s
+Tempo total:            73.656 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 7
+Paralelo: N=5000, host=atlantica04, processos=16, rank0=0
+Tempo de distribuição rank 1: 0.228 s
+Tempo de cálculo rank 1: 64.665 s
+Tempo de cálculo rank 1: 64.665 s
+Tempo de distribuição rank 2: 0.517 s
+Tempo de cálculo rank 2: 64.235 s
+Tempo de cálculo rank 2: 64.235 s
+Tempo de distribuição rank 3: 0.834 s
+Tempo de cálculo rank 3: 67.281 s
+Tempo de cálculo rank 3: 67.281 s
+Tempo de distribuição rank 4: 1.175 s
+Tempo de cálculo rank 4: 64.687 s
+Tempo de cálculo rank 4: 64.687 s
+Tempo de distribuição rank 5: 1.438 s
+Tempo de cálculo rank 5: 64.907 s
+Tempo de cálculo rank 5: 64.907 s
+Tempo de distribuição rank 6: 1.668 s
+Tempo de cálculo rank 6: 67.029 s
+Tempo de cálculo rank 6: 67.029 s
+Tempo de distribuição rank 7: 2.294 s
+Tempo de cálculo rank 7: 64.525 s
+Tempo de cálculo rank 7: 64.525 s
+Tempo de distribuição rank 8: 2.618 s
+Tempo de cálculo rank 8: 64.663 s
+Tempo de cálculo rank 8: 64.663 s
+Tempo de distribuição rank 9: 2.952 s
+Tempo de cálculo rank 9: 67.555 s
+Tempo de cálculo rank 9: 67.555 s
+Tempo de distribuição rank 10: 3.258 s
+Tempo de cálculo rank 10: 66.073 s
+Tempo de cálculo rank 10: 66.073 s
+Tempo de distribuição rank 11: 3.520 s
+Tempo de cálculo rank 11: 67.441 s
+Tempo de cálculo rank 11: 67.441 s
+Tempo de distribuição rank 12: 3.862 s
+Tempo de cálculo rank 12: 66.192 s
+Tempo de cálculo rank 12: 66.192 s
+Tempo de distribuição rank 13: 4.105 s
+Tempo de cálculo rank 13: 67.100 s
+Tempo de cálculo rank 13: 67.100 s
+Tempo de distribuição rank 14: 4.390 s
+Tempo de cálculo rank 14: 64.568 s
+Tempo de cálculo rank 14: 64.568 s
+Tempo de distribuição rank 15: 4.759 s
+Tempo de cálculo rank 15: 67.462 s
+Tempo de cálculo rank 15: 67.462 s
+Tempo de geração:       1.108 s
+Tempo de distribuição (máximo): 4.760 s
+Tempo de cálculo (máximo):      67.555 s
+Tempo de coleta:        0.448 s
+Tempo total:            73.883 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 8
+Paralelo: N=5000, host=atlantica04, processos=16, rank0=0
+Tempo de distribuição rank 1: 0.235 s
+Tempo de cálculo rank 1: 67.961 s
+Tempo de cálculo rank 1: 67.961 s
+Tempo de distribuição rank 2: 0.566 s
+Tempo de cálculo rank 2: 68.098 s
+Tempo de cálculo rank 2: 68.098 s
+Tempo de distribuição rank 3: 0.992 s
+Tempo de cálculo rank 3: 67.376 s
+Tempo de cálculo rank 3: 67.376 s
+Tempo de distribuição rank 4: 1.221 s
+Tempo de cálculo rank 4: 63.459 s
+Tempo de cálculo rank 4: 63.459 s
+Tempo de distribuição rank 5: 1.483 s
+Tempo de cálculo rank 5: 63.682 s
+Tempo de cálculo rank 5: 63.682 s
+Tempo de distribuição rank 6: 1.779 s
+Tempo de cálculo rank 6: 63.790 s
+Tempo de cálculo rank 6: 63.790 s
+Tempo de distribuição rank 7: 2.122 s
+Tempo de cálculo rank 7: 63.199 s
+Tempo de cálculo rank 7: 63.199 s
+Tempo de distribuição rank 8: 2.415 s
+Tempo de cálculo rank 8: 68.262 s
+Tempo de cálculo rank 8: 68.262 s
+Tempo de distribuição rank 9: 2.814 s
+Tempo de cálculo rank 9: 65.357 s
+Tempo de cálculo rank 9: 65.357 s
+Tempo de distribuição rank 10: 3.063 s
+Tempo de cálculo rank 10: 63.578 s
+Tempo de cálculo rank 10: 63.578 s
+Tempo de distribuição rank 11: 3.314 s
+Tempo de cálculo rank 11: 67.534 s
+Tempo de cálculo rank 11: 67.534 s
+Tempo de distribuição rank 12: 3.614 s
+Tempo de cálculo rank 12: 62.935 s
+Tempo de cálculo rank 12: 62.935 s
+Tempo de distribuição rank 13: 3.877 s
+Tempo de cálculo rank 13: 68.323 s
+Tempo de cálculo rank 13: 68.323 s
+Tempo de distribuição rank 14: 4.156 s
+Tempo de cálculo rank 14: 68.478 s
+Tempo de cálculo rank 14: 68.478 s
+Tempo de distribuição rank 15: 4.430 s
+Tempo de cálculo rank 15: 68.355 s
+Tempo de cálculo rank 15: 68.355 s
+Tempo de geração:       1.099 s
+Tempo de distribuição (máximo): 4.430 s
+Tempo de cálculo (máximo):      68.478 s
+Tempo de coleta:        4.919 s
+Tempo total:            74.142 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 9
+Paralelo: N=5000, host=atlantica04, processos=16, rank0=0
+Tempo de distribuição rank 1: 0.245 s
+Tempo de cálculo rank 1: 65.661 s
+Tempo de cálculo rank 1: 65.661 s
+Tempo de distribuição rank 2: 0.477 s
+Tempo de cálculo rank 2: 64.499 s
+Tempo de cálculo rank 2: 64.499 s
+Tempo de distribuição rank 3: 0.846 s
+Tempo de cálculo rank 3: 65.168 s
+Tempo de cálculo rank 3: 65.168 s
+Tempo de distribuição rank 4: 1.098 s
+Tempo de cálculo rank 4: 66.598 s
+Tempo de cálculo rank 4: 66.598 s
+Tempo de distribuição rank 5: 1.327 s
+Tempo de cálculo rank 5: 66.146 s
+Tempo de cálculo rank 5: 66.146 s
+Tempo de distribuição rank 6: 1.693 s
+Tempo de cálculo rank 6: 66.105 s
+Tempo de cálculo rank 6: 66.105 s
+Tempo de distribuição rank 7: 1.941 s
+Tempo de cálculo rank 7: 66.483 s
+Tempo de cálculo rank 7: 66.483 s
+Tempo de distribuição rank 8: 2.171 s
+Tempo de cálculo rank 8: 66.259 s
+Tempo de cálculo rank 8: 66.259 s
+Tempo de distribuição rank 9: 2.428 s
+Tempo de cálculo rank 9: 64.067 s
+Tempo de cálculo rank 9: 64.067 s
+Tempo de distribuição rank 10: 2.745 s
+Tempo de cálculo rank 10: 65.157 s
+Tempo de cálculo rank 10: 65.157 s
+Tempo de distribuição rank 11: 3.062 s
+Tempo de cálculo rank 11: 66.310 s
+Tempo de cálculo rank 11: 66.310 s
+Tempo de distribuição rank 12: 3.373 s
+Tempo de cálculo rank 12: 66.711 s
+Tempo de cálculo rank 12: 66.711 s
+Tempo de distribuição rank 13: 3.662 s
+Tempo de cálculo rank 13: 65.188 s
+Tempo de cálculo rank 13: 65.188 s
+Tempo de distribuição rank 14: 3.946 s
+Tempo de cálculo rank 14: 64.950 s
+Tempo de cálculo rank 14: 64.950 s
+Tempo de distribuição rank 15: 4.305 s
+Tempo de cálculo rank 15: 64.054 s
+Tempo de cálculo rank 15: 64.054 s
+Tempo de geração:       1.185 s
+Tempo de distribuição (máximo): 4.306 s
+Tempo de cálculo (máximo):      66.711 s
+Tempo de coleta:        0.981 s
+Tempo total:            72.466 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 10
+Paralelo: N=5000, host=atlantica04, processos=16, rank0=0
+Tempo de distribuição rank 1: 0.283 s
+Tempo de cálculo rank 1: 68.943 s
+Tempo de cálculo rank 1: 68.943 s
+Tempo de distribuição rank 2: 0.721 s
+Tempo de cálculo rank 2: 63.362 s
+Tempo de cálculo rank 2: 63.362 s
+Tempo de distribuição rank 3: 1.011 s
+Tempo de cálculo rank 3: 63.943 s
+Tempo de cálculo rank 3: 63.943 s
+Tempo de distribuição rank 4: 1.250 s
+Tempo de cálculo rank 4: 60.767 s
+Tempo de cálculo rank 4: 60.767 s
+Tempo de distribuição rank 5: 1.724 s
+Tempo de cálculo rank 5: 68.735 s
+Tempo de cálculo rank 5: 68.735 s
+Tempo de distribuição rank 6: 2.079 s
+Tempo de cálculo rank 6: 60.917 s
+Tempo de cálculo rank 6: 60.917 s
+Tempo de distribuição rank 7: 2.331 s
+Tempo de cálculo rank 7: 67.883 s
+Tempo de cálculo rank 7: 67.883 s
+Tempo de distribuição rank 8: 2.679 s
+Tempo de cálculo rank 8: 59.620 s
+Tempo de cálculo rank 8: 59.620 s
+Tempo de distribuição rank 9: 2.942 s
+Tempo de cálculo rank 9: 61.873 s
+Tempo de cálculo rank 9: 61.873 s
+Tempo de distribuição rank 10: 3.195 s
+Tempo de cálculo rank 10: 68.803 s
+Tempo de cálculo rank 10: 68.803 s
+Tempo de distribuição rank 11: 3.592 s
+Tempo de cálculo rank 11: 68.245 s
+Tempo de cálculo rank 11: 68.245 s
+Tempo de distribuição rank 12: 3.896 s
+Tempo de cálculo rank 12: 60.458 s
+Tempo de cálculo rank 12: 60.458 s
+Tempo de distribuição rank 13: 4.171 s
+Tempo de cálculo rank 13: 68.838 s
+Tempo de cálculo rank 13: 68.838 s
+Tempo de distribuição rank 14: 4.478 s
+Tempo de cálculo rank 14: 67.831 s
+Tempo de cálculo rank 14: 67.831 s
+Tempo de distribuição rank 15: 4.762 s
+Tempo de cálculo rank 15: 68.899 s
+Tempo de cálculo rank 15: 68.899 s
+Tempo de geração:       1.106 s
+Tempo de distribuição (máximo): 4.762 s
+Tempo de cálculo (máximo):      68.943 s
+Tempo de coleta:        5.426 s
+Tempo total:            75.267 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+Fim:    Mon Nov 30 09:21:10 -03 2026
