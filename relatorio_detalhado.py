@@ -195,10 +195,16 @@ def create_detailed_report(rows, summary, sequential, reference,
         y = _paragraph(
             fig,
             "Trabalho T2 da disciplina Fundamentos de Processamento Paralelo "
-            "e Distribuído (FPPD, 98713-04). Autora: Maria Rodrigues. Conta "
-            "LAD usada nos experimentos: fppd34001. Objetivo: comparar a "
-            "multiplicação sequencial e a versão distribuída com MPI no "
-            "cluster Atlântica.",
+            "e Distribuído (FPPD, 98713-04).",
+            y, fontsize=8.8)
+        y = _paragraph(
+            fig,
+            "Autora: Maria Rodrigues  ·  Conta LAD: fppd34001.",
+            y, fontsize=8.8)
+        y = _paragraph(
+            fig,
+            "Objetivo: comparar a multiplicação sequencial e a versão "
+            "distribuída com MPI no cluster Atlântica.",
             y, fontsize=8.8)
         y = _heading(fig, "Escopo e ambiente", y, fontsize=10.5)
         y = _paragraph(
@@ -600,26 +606,35 @@ def create_detailed_report(rows, summary, sequential, reference,
             fig,
             "O Copilot gerou este relatório e os gráficos, auxiliou nos "
             "testes e apoiou as revisões da implementação Go/MPI e dos "
-            "scripts Slurm. Python foi usado apenas no pós-processamento; "
-            "a multiplicação e as medições foram executadas pela aplicação "
-            "Go/MPI em jobs batch no Atlântica. A autora conferiu os "
-            "resultados nos arquivos .out e responde pela entrega.",
+            "scripts Slurm. A autora conferiu os resultados nos arquivos "
+            ".out e responde pela entrega.",
             y, fontsize=8.3)
-        y = _heading(fig, "Referências e rastreabilidade", y, fontsize=9.5)
+        y = _heading(fig, "Referências", y, fontsize=9.5)
         y = _paragraph(
             fig,
-            "[1] Enunciado T2 — Processamento Paralelo com MPI, FPPD, "
-            "PUCRS (material fornecido no Moodle). [2] Código sequencial "
-            "e kernel fornecidos para o trabalho. [3] mvneves/gompi, "
-            "github.com/mvneves/gompi, versão 0.4.0. [4] Documentação "
-            "do Laboratório de Alto Desempenho: "
+            "[1] Enunciado T2 — Processamento Paralelo com MPI. FPPD, "
+            "PUCRS; material disponibilizado no Moodle.",
+            y, fontsize=8.1)
+        y = _paragraph(
+            fig,
+            "[2] Código sequencial e kernel fornecidos para o trabalho.",
+            y, fontsize=8.1)
+        y = _paragraph(
+            fig,
+            "[3] mvneves/gompi, versão 0.4.0. "
+            "https://github.com/mvneves/gompi.",
+            y, fontsize=8.1)
+        y = _paragraph(
+            fig,
+            "[4] Laboratório de Alto Desempenho (LAD/PUCRS). "
             "https://lad-pucrs.github.io/docs/.",
-            y, fontsize=8.4)
+            y, fontsize=8.1)
+        y = _heading(fig, "Arquivos para auditoria", y, fontsize=9.0)
         _paragraph(
             fig,
             "Os arquivos .out, os scripts dos jobs, medicoes.csv e "
             "resumo_configuracoes.csv acompanham a entrega para permitir "
-            "auditoria de cada número apresentado.",
+            "a conferência dos resultados apresentados.",
             y, fontsize=8.4)
         pdf.savefig(fig)
         plt.close(fig)
